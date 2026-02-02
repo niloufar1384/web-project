@@ -1,0 +1,120 @@
+/* ---------- عمومی ---------- */
+body {
+    margin: 0;
+    font-family: "Vazirmatn", sans-serif;
+    background: radial-gradient(circle at top, #111, #000);
+    color: #fff;
+}
+
+/* ---------- سایدبار ---------- */
+.sidebar {
+    width: 250px;
+    background: rgba(15,15,15,0.95);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10000; /* مطمئن می‌شویم بالای همه چیز باشد */
+    transform: translateX(0);
+    transition: transform 0.3s ease-in-out;
+}
+
+.sidebar.hide {
+    transform: translateX(100%); /* مخفی شدن سایدبار */
+}
+
+.logo {
+    text-align: center;
+    color: #ffc107;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    color: #ffc107;
+    background: rgba(255,255,255,0.15);
+}
+
+/* ---------- Main ---------- */
+.main-content {
+    margin-right: 250px;
+    padding: 25px;
+    transition: margin 0.3s ease-in-out;
+}
+
+/* ---------- کارت‌ها ---------- */
+.glass-card {
+    background: rgba(25,25,25,0.6);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255,255,255,0.15);
+}
+
+/* ---------- بخش‌ها ---------- */
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+/* ---------- جدول ---------- */
+table.table-dark th {
+    color: #ffc107;
+}
+
+/* ---------- چت ---------- */
+.chat-box {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffc107;
+    border-radius: 10px;
+}
+
+/* ---------- واکنش‌گرا ---------- */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(100%);
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-right: 0;
+        padding: 15px;
+    }
+
+    .chat-box {
+        max-height: 180px;
+    }
+}

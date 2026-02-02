@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پرداخت موفق</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/Pay.css">
+</head>
+<body>
+    <div class="container py-4">
+        <div class="payment-card success">
+            <!-- هدر -->
+            <div class="payment-header">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h4 class="fw-bold mb-2">پرداخت موفقیت‌آمیز</h4>
+                <div class="confetti">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+            
+            <!-- بدنه اصلی -->
+            <div class="payment-body">
+                <!-- اطلاعات تراکنش -->
+                <div class="transaction-info">
+                    <div class="info-row">
+                        <span class="label">شماره سفارش:</span>
+                        <span class="value gold-text">ORD-789456</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">مبلغ پرداختی:</span>
+                        <span class="value gold-text">۲۵۰,۰۰۰ تومان</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">زمان پرداخت:</span>
+                        <span class="value">۱۴۰۲/۰۵/۱۵ - ۱۶:۴۵</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">کد رهگیری:</span>
+                        <span class="value gold-text">TRK-98563214</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">وضعیت:</span>
+                        <span class="status-badge success-badge">موفق</span>
+                    </div>
+                </div>
+                
+                <!-- پیام تبریک -->
+                <div class="success-message">
+                    <i class="fas fa-gift gold-icon me-2"></i>
+                    <span>سفارش شما ثبت شد و به زودی ارسال می‌گردد</span>
+                </div>
+                
+                <!-- اطلاعات اضافی -->
+                <div class="additional-info">
+                    <div class="info-box">
+                        <div class="info-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <div class="info-content">
+                            <h6>تحویل سریع</h6>
+                            <p class="small mb-0">سفارش شما طی ۲۴ ساعت آینده آماده ارسال می‌شود</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-box">
+                        <div class="info-icon">
+                            <i class="fas fa-receipt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h6>رسید الکترونیکی</h6>
+                            <p class="small mb-0">رسید پرداخت به ایمیل شما ارسال شد</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- دکمه‌ها -->
+                <div class="action-buttons">
+                    <button class="btn btn-primary btn-action" id="track-btn">
+                        <i class="fas fa-map-marker-alt me-2"></i>
+                        پیگیری سفارش
+                    </button>
+                    <button class="btn btn-secondary btn-action" id="receipt-btn">
+                        <i class="fas fa-download me-2"></i>
+                        دریافت رسید
+                    </button>
+                </div>
+                
+                <!-- نکات مهم -->
+                <div class="important-notes">
+                    <h6 class="section-title">
+                        <i class="fas fa-info-circle gold-icon me-2"></i>
+                        نکات مهم
+                    </h6>
+                    <ul class="notes-list">
+                        <li>کد رهگیری را برای پیگیری سفارش نزد خود نگه دارید</li>
+                        <li>رسید پرداخت به آدرس ایمیل ثبت‌شده ارسال شده است</li>
+                        <li>در صورت هرگونه سوال با پشتیبانی تماس بگیرید</li>
+                    </ul>
+                </div>
+                
+                <!-- اطلاعات تماس -->
+                <div class="contact-info">
+                    <p class="mb-1">
+                        <i class="fas fa-headset gold-icon me-2"></i>
+                        پشتیبانی: <a href="tel:02112345678">۰۲۱-۱۲۳۴۵۶۷۸</a>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- فوتر -->
+            <div class="payment-footer">
+                <p class="mb-0">با تشکر از خرید شما!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="success-script.js"></script>
+</body>
+</html>

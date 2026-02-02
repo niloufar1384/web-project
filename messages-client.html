@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>پنل مشتری</title>
+
+    <!-- Bootstrap RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/messages-client.css">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <aside class="col-auto sidebar p-3">
+            <div class="logo">پنل مشتری</div>
+
+            <a class="menu-link active" data-target="dashboard">داشبورد</a>
+            <a class="menu-link" data-target="orders">سفارش‌ها</a>
+            <a class="menu-link" data-target="messages">پیام‌ها</a>
+            <a class="menu-link" data-target="profile">پروفایل</a>
+            <a class="menu-link" data-target="settings">تنظیمات</a>
+        </aside>
+
+        <!-- Main -->
+        <main class="col main-content">
+
+            <!-- Dashboard -->
+            <div id="dashboard" class="section active">
+                <h1 class="fw-bold mb-4">داشبورد</h1>
+
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="glass-card text-center">
+                            <h5 class="text-warning mb-2">سفارشات ثبت شده</h5>
+                            <h2 class="fw-bold">5</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card text-center">
+                            <h5 class="text-success mb-2">سفارشات در حال انجام</h5>
+                            <h2 class="fw-bold">3</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card text-center">
+                            <h5 class="text-danger mb-2">سفارشات لغو شده</h5>
+                            <h2 class="fw-bold">2</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Orders -->
+            <div id="orders" class="section">
+                <h1 class="fw-bold mb-4">سفارش‌های من</h1>
+                <div class="glass-card">
+                    <div class="table-responsive">
+                        <table class="table table-dark table-borderless align-middle mb-0">
+                            <thead>
+                                <tr class="text-warning">
+                                    <th>عکاس</th>
+                                    <th>تاریخ</th>
+                                    <th>لوکیشن</th>
+                                    <th>وضعیت</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>علی رضایی</td>
+                                    <td>1403/02/18</td>
+                                    <td>بام تهران</td>
+                                    <td><span class="badge bg-success">تکمیل شده</span></td>
+                                </tr>
+                                <tr>
+                                    <td>نرگس مولایی</td>
+                                    <td>1403/02/10</td>
+                                    <td>پارک آب و آتش</td>
+                                    <td><span class="badge bg-warning text-dark">در انتظار</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Messages -->
+            <div id="messages" class="section">
+                <h1 class="fw-bold mb-4">پیام‌ها</h1>
+
+                <div class="glass-card p-3">
+                    <h6 class="mb-3">چت با عکاس</h6>
+
+                    <div class="mb-3" style="max-height: 250px; overflow-y: auto;">
+                        <div class="p-2 mb-2 bg-dark rounded">سلام، لوکیشن مشخص شد؟</div>
+                        <div class="p-2 mb-2 bg-secondary text-white rounded ms-auto" style="width: fit-content;">بله، بام تهران</div>
+                    </div>
+
+                    <div class="d-flex gap-2 mt-2">
+                        <input type="text" class="form-control" placeholder="پیام خود را بنویسید...">
+                        <button class="btn btn-warning">ارسال</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile -->
+            <div id="profile" class="section">
+                <h1 class="fw-bold mb-4">پروفایل من</h1>
+                <div class="glass-card p-4">
+                    <h6 class="text-warning mb-3">اطلاعات حساب کاربری</h6>
+                    <div class="row mb-2">
+                        <div class="col-4 text-muted" >نام کامل:</div>
+                        <div class="col-8">مریم احمدی</div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="col-4 text-muted">ایمیل:</div>
+                        <div class="col-8">example@mail.com</div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="col-4 text-muted">شماره تماس:</div>
+                        <div class="col-8">0912-987-6543</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings -->
+          <div id="settings" class="section">
+    <h1 class="fw-bold mb-4">تنظیمات حساب کاربری</h1>
+
+    <div class="glass-card p-4">
+
+      
+
+        <hr class="bg-secondary">
+
+        <!-- تغییر رمز عبور -->
+        <h6 class="text-warning mb-3">تغییر رمز عبور</h6>
+        <div class="mb-3">
+            <label for="current-password" class="form-label">رمز عبور فعلی:</label>
+            <input type="password" id="current-password" class="form-control" placeholder="رمز عبور فعلی">
+        </div>
+        <div class="mb-3">
+            <label for="new-password" class="form-label">رمز عبور جدید:</label>
+            <input type="password" id="new-password" class="form-control" placeholder="رمز عبور جدید">
+        </div>
+        <div class="mb-3">
+            <label for="confirm-password" class="form-label">تکرار رمز عبور جدید:</label>
+            <input type="password" id="confirm-password" class="form-control" placeholder="تکرار رمز عبور جدید">
+        </div>
+        <button class="btn btn-warning mb-4">ذخیره تغییرات رمز</button>
+
+        <hr class="bg-secondary">
+
+        <!-- تنظیمات اعلان‌ها -->
+        <h6 class="text-warning mb-3">تنظیمات اعلان‌ها</h6>
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="notif-orders" checked>
+            <label class="form-check-label" for="notif-orders">
+                دریافت اعلان برای سفارش‌ها
+            </label>
+        </div>
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="notif-messages" checked>
+            <label class="form-check-label" for="notif-messages">
+                دریافت اعلان برای پیام‌ها
+            </label>
+        </div>
+
+        <hr class="bg-secondary">
+
+        <!-- زبان و تم -->
+        <h6 class="text-warning mb-3">زبان و تم</h6>
+        <div class="mb-3">
+            <label for="language" class="form-label">زبان پنل:</label>
+            <select id="language" class="form-select">
+                <option value="fa" selected>فارسی</option>
+                <option value="en">انگلیسی</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="theme" class="form-label">تم پنل:</label>
+            <select id="theme" class="form-select">
+                <option value="dark" selected>تیره</option>
+                <option value="light">روشن</option>
+            </select>
+        </div>
+
+        <hr class="bg-secondary">
+
+        <!-- حذف حساب -->
+        <h6 class="text-warning mb-3">حذف حساب</h6>
+        <p class="text-muted">در صورت حذف حساب، تمامی اطلاعات شما پاک خواهد شد و قابل بازیابی نیست.</p>
+        <button class="btn btn-danger">حذف حساب کاربری</button>
+    </div>
+</div>
+
+
+        </main>
+
+    </div>
+</div>
+
+<!-- JS ساده -->
+<script src="js/message.js">
+
+</script>
+
+</body>
+</html>

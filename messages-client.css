@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: "Vazirmatn", sans-serif;
+    direction: rtl;
+}
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(180deg, #111, #000);
+    min-height: 100vh;
+    width: 260px;
+}
+
+.sidebar .logo {
+    color: #ffcf33;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.sidebar a {
+    color: #ccc;
+    text-decoration: none;
+    padding: 12px 15px;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: rgba(255,203,51,0.2);
+    color: #ffcf33;
+}
+
+/* Main */
+.main-content {
+    padding: 40px;
+}
+
+/* Sections */
+.section { display: none; }
+.section.active { display: block; }
+
+/* Glass cards */
+.glass-card {
+    background: rgba(25,25,25,0.6);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(255,200,70,0.1);
+    margin-bottom: 20px;
+}
+
+/* Table */
+.table-dark th, .table-dark td {
+    vertical-align: middle;
+}
+
+/* Input and chat */
+.form-control {
+    background: #1a1a1a;
+    border: 1px solid #444;
+    color: #ffdd33;
+}
+
+.form-control::placeholder {
+    color: #ffdd33;
+    opacity: 1;
+}
+
+.btn-warning {
+    background-color: #ffcf33;
+    border: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #ffdd33;
+}
+/* متن‌ها سفید */
+#settings .glass-card,
+#settings .glass-card p,
+#settings .glass-card label,
+#settings .glass-card h6,
+#settings .glass-card select,
+#settings .glass-card input {
+    color: #fff !important;
+}
+
+/* placeholder سفید */
+#settings .glass-card input::placeholder,
+#settings .glass-card textarea::placeholder {
+    color: #ccc !important;
+}
+
+/* پس‌زمینه فرم‌ها تیره */
+#settings .glass-card input,
+#settings .glass-card select,
+#settings .glass-card textarea {
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: #fff;
+}
+
+/* دکمه‌های هشدار و حذف */
+#settings .btn-warning {
+    background-color: #ffcf33;
+    color: #000;
+    border: none;
+}
+
+#settings .btn-danger {
+    background-color: #ff4c4c;
+    color: #fff;
+    border: none;
+}
+/* متن اطلاعات حساب کاربری سفید */
+#profile .glass-card div.row div {
+    color: #fff;
+}
+/* تمام متن‌های داخل اطلاعات حساب کاربری سفید */
+#profile .glass-card,
+#profile .glass-card * {
+    color: #fff !important;
+}
+

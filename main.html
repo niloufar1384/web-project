@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه اصلی | دنیای عکاسان</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/location.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  
+<div class="loading-screen" id="loadingScreen">
+    <div class="loading-logo text-center">
+        <i class="fas fa-camera-retro fa-3x"></i>
+        <h2>دنیای عکاسان</h2>
+        <p>در حال بارگذاری...</p>
+        <div class="loading-spinner"></div>
+    </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-camera-retro me-2"></i>
+      دنیای عکاسان
+    </a>
+    <button class="navbar-toggler gold-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="main.html"><i class="fas fa-home me-1"></i>خانه</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html"><i class="fas fa-blog me-1"></i>مقالات</a></li>
+        <li class="nav-item"><a class="nav-link" href="photogtapher.html"><i class="fas fa-camera me-1"></i>عکاسان</a></li>
+        <li class="nav-item"><a class="nav-link" href="phone.html"><i class="fas fa-envelope me-1"></i>تماس</a></li>
+        <li class="nav-item"><a class="nav-link" href="ruls.html">قوانین</a></li>
+        <li class="nav-item"><a class="nav-link" href="soal.html">سوالات متداول</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">درباره ما</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="log-client.html" class="btn-gold-sm">
+          <i class="fas fa-sign-in-alt me-2"></i>ورود
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- مکان‌ها -->
+<section class="container my-5">
+  <h2 class="text-center mb-5 section-title">📍 مکان‌های عکاسی</h2>
+  <div class="row justify-content-center g-4">
+
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card location-card glass-card" onclick="showPhotographers('park')">
+        <img src="images/melat.jpg" class="card-img-top" alt="پارک ملت">
+        <div class="card-body text-center">
+          <i class="fas fa-tree fa-2x mb-2 text-success"></i>
+          <h5 class="card-title">پارک ملت</h5>
+          <p class="card-text">فضایی سبز و دلنشین برای عکاسی پرتره و خانوادگی.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card location-card glass-card" onclick="showPhotographers('beach')">
+        <img src="images/n1.jpg" class="card-img-top" alt="ساحل">
+        <div class="card-body text-center">
+          <i class="fas fa-umbrella-beach fa-2x mb-2 text-info"></i>
+          <h5 class="card-title">ساحل نقره‌ای</h5>
+          <p class="card-text">مناسب برای عکاسی غروب و عکس‌های عاشقانه.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card location-card glass-card" onclick="showPhotographers('mountain')">
+        <img src="images/d1.jpg" class="card-img-top" alt="کوه">
+        <div class="card-body text-center">
+          <i class="fas fa-mountain fa-2x mb-2 text-warning"></i>
+          <h5 class="card-title">کوه‌های البرز</h5>
+          <p class="card-text">مکان عالی برای عکاسی طبیعت و ماجراجویی.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- بخش عکاسان -->
+<section id="photographer-section" class="container my-5 d-none">
+  <h2 class="text-center mb-4 section-title">📸 عکاسان در این مکان</h2>
+  <div id="photographers-list" class="row justify-content-center g-4"></div>
+</section>
+
+<!-- چرا دنیای عکاسان -->
+<section class="container my-5">
+  <h2 class="text-center mb-5 section-title">✨ چرا دنیای عکاسان؟</h2>
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="glass-card p-4 text-center">
+        <i class="fa-solid fa-camera-retro fa-3x mb-3 text-warning"></i>
+        <h5>عکاسان حرفه‌ای</h5>
+        <p>منتخب بهترین عکاسان هر شهر با نمونه‌کار واقعی</p>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="glass-card p-4 text-center">
+        <i class="fa-solid fa-location-dot fa-3x mb-3 text-info"></i>
+        <h5>بر اساس موقعیت</h5>
+        <p>عکاس مناسب مکان موردنظر خودت رو سریع پیدا کن</p>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="glass-card p-4 text-center">
+        <i class="fa-solid fa-star fa-3x mb-3 text-success"></i>
+        <h5>امتیاز کاربران</h5>
+        <p>انتخاب عکاس بر اساس نظر کاربران واقعی</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- بلاگ -->
+<section class="container my-5">
+  <h2 class="text-center mb-5 section-title">📰 جدیدترین مطالب بلاگ</h2>
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card glass-card">
+        <a href="m.html">
+          <img src="images/tehran.webp" class="card-img-top" alt="تهران">
+          <div class="card-body">
+            <h5>بهترین لوکیشن‌های عکاسی در تهران</h5>
+            <p class="small">معرفی ۱۰ مکان جذاب برای عکاسی حرفه‌ای</p>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card glass-card">
+        <a href="zhest.html">
+          <img src="images/zhest.jpg" class="card-img-top" alt="ژست">
+          <div class="card-body">
+            <h5>چطور ژست بگیریم؟</h5>
+            <p class="small">راهنمای ژست برای عکس‌های پرتره</p>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card glass-card">
+        <a href="ax.html">
+          <img src="images/دوربین.jpg" class="card-img-top" alt="انتخاب عکاس">
+          <div class="card-body">
+            <h5>انتخاب عکاس مناسب</h5>
+            <p class="small">نکات مهم قبل از رزرو عکاس</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="glass-footer mt-5">
+  <div class="footer-wave">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+  </div>
+  <div class="footer-content">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <div class="footer-brand">
+            <i class="fas fa-camera-retro fa-2x gold-icon mb-3"></i>
+            <h3 class="footer-title">دنیای عکاسان</h3>
+            <p class="footer-subtitle">جامعه تخصصی عکاسان ایران - آموزش، اشتراک تجربه و رشد هنری</p>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h5 class="footer-heading">دسترسی سریع</h5>
+          <ul class="footer-links">
+            <li><a href="main.html">خانه</a></li>
+            <li><a href="blog.html">مقالات</a></li>
+            <li><a href="photogtapher.html">عکاسان</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h5 class="footer-heading">ارتباط با ما</h5>
+          <p><i class="fas fa-envelope gold-icon me-2"></i>info@photoworld.ir</p>
+          <p><i class="fas fa-phone gold-icon me-2"></i>۰۲۱ - ۱۲۳۴۵۶۷۸</p>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom d-flex justify-content-between">
+        <p class="footer-copy"><i class="far fa-copyright me-1"></i> کلیه حقوق برای دنیای عکاسان محفوظ است © ۱۴۰۴</p>
+        <a href="ruls.html" class="footer-link">قوانین و مقررات</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" title="بازگشت به بالا">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

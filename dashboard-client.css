@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle at top, #111, #000);
+    color: #fff;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+.sidebar {
+    background: rgba(15,15,15,0.85);
+    backdrop-filter: blur(8px);
+    min-height: 100vh;
+    border-left: 1px solid rgba(255, 254, 253, 0.15);
+}
+
+.sidebar .logo {
+    text-align: center;
+    color: #ffc107;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    background: rgba(245, 245, 245, 0.2);
+    color: #ffc107;
+}
+
+.glass-card {
+    background: rgba(25,25,25,0.6);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.15);
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+table.table-dark th {
+    color: #ffc107;
+}
+
+.chat-box {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffc107;
+    border-radius: 10px;
+}
+
+.glass-card-dark {
+    background: rgba(30, 30, 30, 0.85);
+    border-radius: 15px;
+    color: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.list-group-dark .list-group-item {
+    background: rgba(30, 30, 30, 0.85);
+    border: none;
+    color: #fff;
+}

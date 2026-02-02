@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Vazirmatn', sans-serif;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    height: 100vh;
+}
+
+/* نور طلایی پس‌زمینه */
+body::before {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, #ffce58, transparent 70%);
+    top: -100px;
+    right: -80px;
+    opacity: 0.15;
+    filter: blur(150px);
+}
+
+.auth-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 15px; /* برای موبایل */
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 360px; /* فرم در دسکتاپ */
+    padding: 40px;
+    background: rgba(25, 25, 25, 0.55);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    box-shadow: 0 0 40px rgba(255, 193, 7, 0.2);
+    animation: fadeIn .8s ease-out;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+/* انیمیشن ورود */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #ffcf5b;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #fff;
+    transition: .3s;
+    margin-top: 5px;
+}
+
+input:focus {
+    border-color: #ffcf5b;
+    box-shadow: 0 0 12px rgba(255,200,70,0.5);
+    background: rgba(255,200,70,0.1);
+    outline: none;
+}
+
+.btn-primary {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background: linear-gradient(90deg, #ffb300, #ffd86b);
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 0 15px rgba(255,200,80,0.4);
+}
+
+.btn-primary:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(255,200,80,0.8);
+}
+
+.switch-page {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.switch-page a {
+    color: #ffcf5b;
+    text-decoration: none;
+}
+
+/* ---------- واکنش‌گرا ---------- */
+@media (max-width: 400px) {
+    .auth-container {
+        padding: 30px 20px;
+    }
+}

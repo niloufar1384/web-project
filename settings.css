@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    background: #000;
+    font-family: "Vazirmatn", sans-serif;
+    display: flex;
+    color: #fff;
+}
+
+.sidebar {
+    width: 250px;
+    padding: 25px;
+    background: rgba(20,20,20,0.6);
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    color: #ffcf5b;
+    text-align: center;
+}
+
+.menu {
+    list-style: none;
+    margin-top: 35px;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    padding: 10px;
+    color: #ccc;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: rgba(255,193,7,0.2);
+    color: #ffcf5b;
+}
+
+.main {
+    flex: 1;
+    padding: 40px;
+}
+
+.settings-form {
+    width: 380px;
+    background: rgba(25,25,25,0.6);
+    padding: 30px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(255,200,70,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #eee;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+}
+
+input:focus {
+    border-color: #ffcf5b;
+    background: rgba(255,193,7,0.1);
+    box-shadow: 0 0 12px rgba(255,193,7,0.4);
+    outline: none;
+}
+
+.btn-primary {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background: linear-gradient(90deg, #ffb300, #ffd86b);
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(255,200,80,0.7);
+}

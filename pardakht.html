@@ -1,0 +1,196 @@
+<html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه پرداخت | دنیای عکاسان</title>
+    
+    <!-- Bootstrap RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/pardakht.css">
+</head>
+<body>
+
+<!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-camera-retro me-2"></i>
+                <span>دنیای عکاسان</span>
+            </a>
+            
+            <button class="navbar-toggler gold-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="main.html"><i class="fas fa-home me-1"></i>خانه</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="blog.html"><i class="fas fa-blog me-1"></i>مقالات</a>
+                    </li>
+                    <li class="nav-item">
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="photogtapher.html"><i class="fas fa-camera me-1"></i>عکاسان</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="phone.html"><i class="fas fa-envelope me-1"></i>تماس</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ruls.html"></i>قوانین</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="soal.html"></i>سوالات متداول</a>
+                    </li>
+                                            <li class="nav-item">
+                        <a class="nav-link" href="about.html"><i ></i>درباره ما </a>
+                    </li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="log-client.html" class="btn-gold-sm">
+                        <i class="fas fa-sign-in-alt me-2"></i>ورود
+                    </a>
+                                   </div>
+            </div>
+        </div>
+    </nav>
+<!-- PAYMENT SECTION -->
+<section class="container my-5">
+    <div class="row justify-content-center g-4">
+
+        <!-- PAYMENT FORM -->
+        <div class="col-md-6">
+            <div class="glass-card p-4">
+                <h3 class="mb-4 text-center">پرداخت امن</h3>
+                <form>
+                    <div class="mb-3">
+                        <label for="cardName" class="form-label">نام روی کارت</label>
+                        <input type="text" class="form-control" id="cardName" placeholder="مثلاً علی رضایی">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="cardNumber" class="form-label">شماره کارت</label>
+                        <input type="text" class="form-control" id="cardNumber" placeholder="1234 5678 9012 3456">
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label for="expDate" class="form-label">تاریخ انقضا</label>
+                            <input type="text" class="form-control" id="expDate" placeholder="MM/YY">
+                        </div>
+                        <div class="col-6">
+                            <label for="cvv" class="form-label">CVV</label>
+                            <input type="text" class="form-control" id="cvv" placeholder="123">
+                        </div>
+                    </div>
+                    <a href="Pay.html" class="btn btn-gold w-100 mt-3">
+                    <i class="fas fa-lock"></i> پرداخت امن
+                    </a>
+
+                </form>
+            </div>
+        </div>
+
+        <!-- ORDER SUMMARY -->
+        <div class="col-md-4">
+            <div class="glass-card p-4">
+                <h4 class="mb-4 text-center">خلاصه سفارش</h4>
+                <ul class="list-group mb-3">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        رزرو عکاس علی رضایی
+                        <span>۸۰۰٬۰۰۰ تومان</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        هزینه خدمات
+                        <span>۵۰٬۰۰۰ تومان</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center fw-bold">
+                        مجموع
+                        <span>۸۵۰٬۰۰۰ تومان</span>
+                    </li>
+                </ul>
+                <p class="text-muted text-center small">پرداخت امن و رمزگذاری شده</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+ <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-4 mb-lg-0">
+                        <div class="footer-brand">
+                            <i class="fas fa-camera-retro fa-2x gold-icon mb-3"></i>
+                            <h3 class="footer-title">دنیای عکاسان</h3>
+                            <p class="footer-subtitle">
+                                جامعه تخصصی عکاسان ایران - آموزش، اشتراک تجربه و رشد هنری
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                        <h5 class="footer-heading">دسترسی سریع</h5>
+                        <ul class="footer-links">
+                            <li><a href="main.html">خانه</a></li>
+                            <li><a href="blog.html">مقالات</a></li>
+                            <li><a href="photogtapher.html">عکاسان</a></li>
+                            
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-4">
+                        <h5 class="footer-heading">ارتباط با ما</h5>
+                        <div class="contact-info">
+                            <p>
+                                <i class="fas fa-envelope gold-icon me-2"></i>
+                                info@photoworld.ir
+                            </p>
+                            <p>
+                                <i class="fas fa-phone gold-icon me-2"></i>
+                                ۰۲۱ - ۱۲۳۴۵۶۷۸
+                            </p>
+                           
+                        </div>
+                    </div>
+                </div>
+                
+                <hr class="footer-divider">
+                
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <p class="footer-copy">
+                                <i class="far fa-copyright me-1"></i>
+                                کلیه حقوق برای دنیای عکاسان محفوظ است © ۱۴۰۴
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <a href="ruls.html" class="footer-link">قوانین و مقررات</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

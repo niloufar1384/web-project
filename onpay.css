@@ -1,0 +1,341 @@
+/* استایل‌های صفحه پرداخت ناموفق - نسخه جمع‌وجور */
+
+:root {
+    --primary-black: #121212;
+    --secondary-black: #1a1a1a;
+    --accent-black: #2a2a2a;
+    --primary-gold: #d4af37;
+    --secondary-gold: #ffd700;
+    --light-gold: #f5e8aa;
+    --text-light: #f8f9fa;
+    --text-muted: #adb5bd;
+    --danger-red: #dc3545;
+}
+
+* {
+    font-family: 'Vazirmatn', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: var(--text-light);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.03) 0%, transparent 50%);
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* کارت اصلی */
+.payment-card {
+    background-color: var(--primary-black);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    position: relative;
+}
+
+.payment-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-gold), var(--secondary-gold));
+    z-index: 1;
+}
+
+/* هدر */
+.payment-header {
+    background: linear-gradient(135deg, var(--secondary-black) 0%, #151515 100%);
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    position: relative;
+}
+
+.failure-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold));
+    color: var(--primary-black);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.payment-header h4 {
+    color: var(--text-light);
+    font-weight: 700;
+}
+
+/* بدنه */
+.payment-body {
+    padding: 25px 20px;
+}
+
+/* اطلاعات تراکنش */
+.transaction-info {
+    background-color: var(--secondary-black);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.info-row:first-child {
+    padding-top: 0;
+}
+
+.label {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.value {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.gold-text {
+    color: var(--primary-gold) !important;
+}
+
+.status-badge {
+    background: linear-gradient(135deg, var(--danger-red), #ff6b6b);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* پیام خطا */
+.error-message {
+    background-color: rgba(220, 53, 69, 0.1);
+    border-right: 3px solid var(--danger-red);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.gold-icon {
+    color: var(--primary-gold);
+    font-size: 1.1rem;
+}
+
+/* شمارش معکوس */
+.countdown-container {
+    background-color: var(--secondary-black);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.countdown-number {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-gold);
+}
+
+.progress {
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--danger-red), #ff6b6b);
+    border-radius: 3px;
+    transition: width 1s linear;
+}
+
+/* دکمه‌ها */
+.action-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.btn-action {
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold));
+    color: var(--primary-black);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--secondary-gold), var(--primary-gold));
+    color: var(--primary-black);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-secondary {
+    background-color: var(--accent-black);
+    color: var(--text-light);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-black);
+    color: var(--primary-gold);
+    border-color: var(--primary-gold);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* دلایل احتمالی */
+.reasons {
+    background-color: rgba(212, 175, 55, 0.05);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-right: 3px solid var(--primary-gold);
+}
+
+.section-title {
+    color: var(--text-light);
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.reasons-list {
+    list-style-type: none;
+    padding-right: 0;
+    margin-bottom: 0;
+}
+
+.reasons-list li {
+    padding: 8px 0;
+    padding-right: 25px;
+    position: relative;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.1);
+}
+
+.reasons-list li:last-child {
+    border-bottom: none;
+}
+
+.reasons-list li:before {
+    content: "•";
+    color: var(--primary-gold);
+    font-size: 1.2rem;
+    position: absolute;
+    right: 0;
+    top: 7px;
+}
+
+/* اطلاعات تماس */
+.contact-info {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.contact-info p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.contact-info a {
+    color: var(--primary-gold);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-info a:hover {
+    color: var(--secondary-gold);
+    text-decoration: underline;
+}
+
+/* رسپانسیو */
+@media (max-width: 576px) {
+    body {
+        padding: 10px;
+    }
+    
+    .payment-card {
+        border-radius: 14px;
+    }
+    
+    .payment-header {
+        padding: 20px 15px;
+    }
+    
+    .payment-body {
+        padding: 20px 15px;
+    }
+    
+    .action-buttons {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .failure-icon {
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        font-size: 40px;
+    }
+    
+    .payment-header h4 {
+        font-size: 1.2rem;
+    }
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ویرایش پروفایل</title>
+
+    <!-- Bootstrap RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/v.css">
+</head>
+<body>
+
+<div class="container my-5">
+
+    <div class="glass-card p-4">
+        <h3 class="fw-bold mb-4 text-warning">ویرایش پروفایل کاربری</h3>
+
+        <form>
+
+            <!-- Avatar -->
+            <div class="text-center mb-4">
+                <img src="images/ee.jpg" class="rounded-circle mb-2" width="100">
+                <div>
+                    <input type="file" class="form-control mt-2">
+                </div>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="form-label">نام و نام خانوادگی</label>
+                    <input type="text" class="form-control" value="محمد رضایی">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">نام کاربری</label>
+                    <input type="text" class="form-control" value="mrezaei">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">ایمیل</label>
+                    <input type="email" class="form-control" value="example@mail.com">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">شماره موبایل</label>
+                    <input type="text" class="form-control" value="09121234567">
+                </div>
+
+                <div class="col-md-12">
+                    <label class="form-label">بیوگرافی</label>
+                    <textarea class="form-control" rows="3">عکاس پرتره و فضای باز با ۵ سال سابقه کاری</textarea>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">شهر</label>
+                    <input type="text" class="form-control" value="تهران">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">تاریخ تولد</label>
+                    <input type="date" class="form-control">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">رمز عبور جدید</label>
+                    <input type="password" class="form-control">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">تکرار رمز عبور</label>
+                    <input type="password" class="form-control">
+                </div>
+
+            </div>
+
+            <div class="d-flex gap-2 mt-4">
+                <button type="submit" class="btn btn-warning px-4">
+                    ذخیره تغییرات
+                </button>
+                <a href="dashboard.html" class="btn btn-secondary">
+                    بازگشت
+                </a>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

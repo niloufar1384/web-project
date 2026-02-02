@@ -1,0 +1,75 @@
+/* بدنه کلی */
+body {
+    margin: 0;
+    font-family: "Vazirmatn", sans-serif;
+    background: #121212;
+    color: #fff;
+}
+
+/* Sidebar */
+.sidebar {
+    background: rgba(20, 20, 20, 0.9);
+    min-height: 100vh;
+    border-left: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffcf5b;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* منو */
+.menu-link {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.menu-link:hover,
+.menu-link.active {
+    background: rgba(255, 193, 7, 0.2);
+    color: #ffcf5b;
+}
+
+/* کارت‌ها */
+.glass-card {
+    background: rgba(25, 25, 25, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 15px;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.1);
+}
+
+/* جداول */
+.table-dark th,
+.table-dark td {
+    color: #fff !important;
+}
+
+/* چت باکس */
+.chat-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.chat-box .bg-dark {
+    background-color: #1e1e1e !important;
+    color: #fff !important;
+}
+.chat-box .bg-secondary {
+    background-color: #333 !important;
+    color: #fff !important;
+}
+
+/* پروفایل */
+.glass-card img {
+    border: 2px solid #ffcf5b;
+}

@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جزئیات مکان | دنیای عکاسان</title>
+    <!-- Bootstrap 5 RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/j.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Notification Toast Container -->
+    <div id="toastContainer" class="toast-container position-fixed bottom-0 start-0 p-3"></div>
+    
+    <!-- Notification Bar (Fixed Top) -->
+    <div class="notification-bar alert alert-warning alert-dismissible fade show mb-0" role="alert">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <i class="fas fa-bell me-2"></i>
+                <strong>تخفیف ویژه!</strong> رزرو عکاس در این مکان تا پایان هفته ۲۰٪ تخفیف دارد.
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-camera-retro me-2 gold-text"></i>
+                <span class="gold-gradient-text fw-bold">دنیای عکاسان</span>
+            </a>
+            
+            <button class="navbar-toggler gold-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="main.html"><i class="fas fa-home me-1"></i> خانه</a>
+                    </li>
+                    <li class="nav-item">
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="photogtapher.html"><i class="fas fa-camera me-1"></i> عکاسان</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="zhest.html"><i class="fas fa-blog me-1"></i> مقالات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="phone.html"><i class="fas fa-envelope me-1"></i> تماس</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ruls.html"></i>قوانین</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="soal.html"></i>سوالات متداول</a>
+                    </li>
+                                                <li class="nav-item">
+                        <a class="nav-link" href="about.html"><i ></i>درباره ما </a>
+                    </li>
+                </ul>
+                
+                
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="btn btn-sm btn-outline-gold me-2" onclick="showLoginModal()">
+                        <a class="nav-item"></a> ورود
+                    </button>
+                    <button class="btn btn-sm btn-gold" onclick="showBookingModal()">
+                        <i class="fas fa-calendar-check me-2"></i> رزرو عکاس
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <div class="row align-items-center min-vh-80">
+                    <div class="col-lg-8">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="index.html">خانه</a></li>
+                                <li class="breadcrumb-item"><a href="locations.html">مکان‌ها</a></li>
+                                <li class="breadcrumb-item active gold-text" aria-current="page">پارک ملت تهران</li>
+                            </ol>
+                        </nav>
+                        
+                        <h1 class="display-4 fw-bold mb-4 gold-gradient-text">پارک ملت تهران</h1>
+                        <div class="location-meta mb-4">
+                            <span class="badge bg-gold-transparent me-2"><i class="fas fa-map-marker-alt me-1"></i> تهران، خیابان ولیعصر</span>
+                            <span class="badge bg-gold-transparent me-2"><i class="fas fa-clock me-1"></i> ۶ صبح تا ۱۰ شب</span>
+                            <span class="badge bg-gold-transparent me-2"><i class="fas fa-star me-1"></i> ۴.۸/۵</span>
+                            <span class="badge bg-gold-transparent"><i class="fas fa-users me-1"></i> ۲۵۰+ عکاس</span>
+                        </div>
+                        
+                        <p class="lead mb-4">یکی از زیباترین و بزرگترین پارک‌های تهران با فضای سبز گسترده، دریاچه مصنوعی و امکانات تفریحی متنوع. مکانی ایده‌آل برای عکاسی پرتره، خانوادگی و طبیعت.</p>
+                        
+                        <div class="hero-actions">
+                            <button class="btn btn-lg btn-gold me-3" onclick="showPhotographersModal()">
+                                <i class="fas fa-camera me-2"></i> مشاهده عکاسان
+                            </button>
+                            <button class="btn btn-lg btn-outline-gold" onclick="showLocationModal()">
+                                <i class="fas fa-info-circle me-2"></i> اطلاعات بیشتر
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="location-card glass-card text-center">
+                            <div class="location-stats">
+                                <h4 class="gold-text mb-4"><i class="fas fa-chart-line me-2"></i> آمار مکان</h4>
+                                <div class="stat-item">
+                                    <span class="stat-label">عکاسان فعال</span>
+                                    <span class="stat-value gold-text">۱۵</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">امتیاز کاربران</span>
+                                    <span class="stat-value gold-text">۴.۸/۵</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">هزینه ورودی</span>
+                                    <span class="stat-value gold-text">رایگان</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">بهترین فصل</span>
+                                    <span class="stat-value gold-text">بهار و پاییز</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-gold w-100 mt-4" onclick="showSaveModal()">
+                                <i class="far fa-bookmark me-2"></i> ذخیره در علاقه‌مندی‌ها
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header mb-5">
+                    <h2 class="section-title"><i class="fas fa-images me-3 gold-text"></i> گالری تصاویر</h2>
+                    <p class="section-subtitle">نمونه عکس‌های گرفته شده در این مکان</p>
+                </div>
+                
+                <div class="row g-4 gallery-grid">
+                    <div class="col-md-4">
+                        <div class="gallery-item" onclick="showImageModal('images/gallery1.jpg', 'عکس منظره پارک')">
+                            <img src="images/melat.jpg" class="img-fluid rounded" alt="منظره پارک">
+                            <div class="gallery-overlay">
+                                <h5 class="gold-text">منظره اصلی پارک</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="gallery-item" onclick="showImageModal('images/gallery2.jpg', 'دریاچه مصنوعی')">
+                            <img src="images/d1.jpg" class="img-fluid rounded" alt="دریاچه">
+                            <div class="gallery-overlay">
+                                <h5 class="gold-text">دریاچه مصنوعی</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="gallery-item" onclick="showImageModal('images/gallery3.jpg', 'فضای سبز')">
+                            <img src="images/d.jpg" class="img-fluid rounded" alt="فضای سبز">
+                            <div class="gallery-overlay">
+                                <h5 class="gold-text">فضای سبز گسترده</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+               
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section-padding bg-dark">
+            <div class="container">
+                <div class="section-header mb-5">
+                    <h2 class="section-title"><i class="fas fa-star me-3 gold-text"></i> ویژگی‌های مکان</h2>
+                    <p class="section-subtitle">چرا این مکان برای عکاسی مناسب است؟</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-card glass-card text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-sun fa-2x"></i>
+                            </div>
+                            <h5 class="gold-text mb-3">نور طبیعی عالی</h5>
+                            <p>نورپردازی طبیعی در ساعات طلایی عکاسی</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-card glass-card text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-tree fa-2x"></i>
+                            </div>
+                            <h5 class="gold-text mb-3">طبیعت بکر</h5>
+                            <p>مناظر طبیعی متنوع و فضای سبز گسترده</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-card glass-card text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-water fa-2x"></i>
+                            </div>
+                            <h5 class="gold-text mb-3">دریاچه مصنوعی</h5>
+                            <p>انعکاس نور در آب برای عکس‌های خلاقانه</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-card glass-card text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-utensils fa-2x"></i>
+                            </div>
+                            <h5 class="gold-text mb-3">امکانات رفاهی</h5>
+                            <p>کافه، رستوران و سرویس بهداشتی در محل</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photographers Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header mb-5">
+                    <h2 class="section-title"><i class="fas fa-camera me-3 gold-text"></i> عکاسان فعال</h2>
+                    <p class="section-subtitle">بهترین عکاسان این مکان</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="photographer-card glass-card text-center">
+                            <img src="images/gg.jpg" class="photographer-img rounded-circle mb-3" alt="هانیه ساجدی">
+                            <h5 class="gold-text mb-2">هانیه ساجدی</h5>
+                            <p class="text-muted mb-3">متخصص پرتره و طبیعت</p>
+                            <div class="rating mb-3">
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star-half-alt gold-text"></i>
+                                <span class="ms-2">۴.۷</span>
+                            </div>
+                            <button class="btn btn-outline-gold btn-sm" onclick="showPhotographerModal(1)">
+                                <i class="fas fa-eye me-1"></i> مشاهده پروفایل
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="photographer-card glass-card text-center">
+                            <img src="images/33.jpg" class="photographer-img rounded-circle mb-3" alt="محمد رضایی">
+                            <h5 class="gold-text mb-2">محمد رضایی</h5>
+                            <p class="text-muted mb-3">عکاس منظره و فضای باز</p>
+                            <div class="rating mb-3">
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <span class="ms-2">۵.۰</span>
+                            </div>
+                            <button class="btn btn-outline-gold btn-sm" onclick="showPhotographerModal(2)">
+                                <i class="fas fa-eye me-1"></i> مشاهده پروفایل
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="photographer-card glass-card text-center">
+                            <img src="images/photographer11.jpg" class="photographer-img rounded-circle mb-3" alt="پریسا نادری">
+                            <h5 class="gold-text mb-2">پریسا نادری</h5>
+                            <p class="text-muted mb-3">عکاس عروسی و خانوادگی</p>
+                            <div class="rating mb-3">
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="fas fa-star gold-text"></i>
+                                <i class="far fa-star gold-text"></i>
+                                <span class="ms-2">۴.۰</span>
+                            </div>
+                            <button class="btn btn-outline-gold btn-sm" onclick="showPhotographerModal(3)">
+                                <i class="fas fa-eye me-1"></i> مشاهده پروفایل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+               
+            </div>
+        </section>
+
+        <!-- Booking CTA -->
+        <section class="cta-section section-padding">
+            <div class="container text-center">
+                <div class="cta-content">
+                    <h2 class="display-5 gold-gradient-text mb-4">آماده عکاسی حرفه‌ای هستید؟</h2>
+                    <p class="lead mb-5">با بهترین عکاسان این مکان ارتباط برقرار کنید و خاطرات خود را ماندگار کنید</p>
+                    <div class="cta-buttons">
+                       
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-gold btn-back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ========== MODALS ========== -->
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title gold-text"><i class="fas fa-sign-in-alt me-2"></i> ورود به حساب کاربری</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">ایمیل</label>
+                            <input type="email" class="form-control dark-input" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">رمز عبور</label>
+                            <input type="password" class="form-control dark-input" id="loginPassword" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">مرا به خاطر بسپار</label>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100">ورود</button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <a href="#" class="text-gold">فراموشی رمز عبور؟</a>
+                        <p class="mt-2">حساب کاربری ندارید؟ <a href="#" class="text-gold" onclick="showRegisterModal()">ثبت نام کنید</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content glass-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title gold-text"><i class="fas fa-calendar-check me-2"></i> رزرو عکاس</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">تاریخ عکاسی</label>
+                                <input type="date" class="form-control dark-input" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">ساعت عکاسی</label>
+                                <select class="form-select dark-input" required>
+                                    <option value="">انتخاب کنید</option>
+                                    <option>۸:۰۰ - ۱۰:۰۰ صبح</option>
+                                    <option>۱۰:۰۰ - ۱۲:۰۰</option>
+                                    <option>۱۶:۰۰ - ۱۸:۰۰ عصر</option>
+                                    <option>۱۸:۰۰ - ۲۰:۰۰</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">نوع عکاسی</label>
+                                <select class="form-select dark-input" required>
+                                    <option value="">انتخاب کنید</option>
+                                    <option>پرتره</option>
+                                    <option>خانوادگی</option>
+                                    <option>عروسی</option>
+                                    <option>منظره</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">تعداد نفرات</label>
+                                <input type="number" class="form-control dark-input" min="1" max="20" value="1" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label">توضیحات (اختیاری)</label>
+                                <textarea class="form-control dark-input" rows="3" placeholder="توضیحات خاص درباره جلسه عکاسی..."></textarea>
+                            </div>
+                        </div>
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle me-2"></i> پس از ثبت درخواست، عکاسان مناسب با شما تماس خواهند گرفت.
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100">ثبت درخواست رزرو</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photographer Details Modal -->
+    <div class="modal fade" id="photographerModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content glass-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title gold-text" id="photographerModalTitle">جزئیات عکاس</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="photographerModalContent">
+                        <!-- Content will be loaded by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Gallery Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content glass-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title gold-text" id="imageModalTitle"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" class="img-fluid rounded" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast Template -->
+    <div id="successToastTemplate" class="d-none">
+        <div class="toast" role="alert">
+            <div class="toast-header bg-success text-white">
+                <i class="fas fa-check-circle me-2"></i>
+                <strong class="me-auto">موفقیت</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body"></div>
+        </div>
+    </div>
+
+    <!-- Error Toast Template -->
+    <div id="errorToastTemplate" class="d-none">
+        <div class="toast" role="alert">
+            <div class="toast-header bg-danger text-white">
+                <i class="fas fa-exclamation-circle me-2"></i>
+                <strong class="me-auto">خطا</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-brand">
+                        <i class="fas fa-camera-retro fa-2x gold-text mb-3"></i>
+                        <h4 class="footer-title gold-text">دنیای عکاسان</h4>
+                        <p class="footer-text">کشف بهترین مکان‌های عکاسی ایران</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <ul class="footer-links">
+                        <li><a href="main.html">خانه</a></li>
+                        <li><a href="photogtapher.html">عکاسان</a></li>
+                        <li><a href="blog.html">مقالات</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2 gold-text"></i> info@photoworld.ir</p>
+                        <p><i class="fas fa-phone me-2 gold-text"></i> ۰۲۱-۱۲۳۴۵۶۷۸</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                   
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p class="copyright">© ۱۴۰۳ دنیای عکاسان. تمامی حقوق محفوظ است.</p>
+                <div class="footer-links">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/j.js"></script>
+</body>
+</html>
